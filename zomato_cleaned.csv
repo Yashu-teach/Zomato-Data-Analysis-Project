@@ -1,0 +1,149 @@
+name,online_order,book_table,rate,votes,approx_cost(for two people),listed_in(type),cost_bin
+Jalsa,Yes,Yes,4.1,775,800,Buffet,600-1000
+Spice Elephant,Yes,No,4.1,787,800,Buffet,600-1000
+San Churro Cafe,Yes,No,3.8,918,800,Buffet,600-1000
+Addhuri Udupi Bhojana,No,No,3.7,88,300,Buffet,<300
+Grand Village,No,No,3.8,166,600,Buffet,300-600
+Timepass Dinner,Yes,No,3.8,286,600,Buffet,300-600
+Rosewood International Hotel - Bar & Restaurant,No,No,3.6,8,800,Buffet,600-1000
+Onesta,Yes,Yes,4.6,2556,600,Cafes,300-600
+Penthouse Cafe,Yes,No,4.0,324,700,other,600-1000
+Smacznego,Yes,No,4.2,504,550,Cafes,300-600
+Village Café,Yes,No,4.1,402,500,Cafes,300-600
+Cafe Shuffle,Yes,Yes,4.2,150,600,Cafes,300-600
+The Coffee Shack,Yes,Yes,4.2,164,500,Cafes,300-600
+Caf-Eleven,No,No,4.0,424,450,Cafes,300-600
+San Churro Cafe,Yes,No,3.8,918,800,Cafes,600-1000
+Cafe Vivacity,Yes,No,3.8,90,650,Cafes,600-1000
+Catch-up-ino,Yes,No,3.9,133,800,Cafes,600-1000
+Kirthi's Biryani,Yes,No,3.8,144,700,Cafes,600-1000
+T3H Cafe,No,No,3.9,93,300,Cafes,<300
+360 Atoms Restaurant And Cafe,Yes,No,3.1,13,400,Cafes,300-600
+The Vintage Cafe,Yes,No,3.0,62,400,Cafes,300-600
+Woodee Pizza,Yes,No,3.7,180,500,Cafes,300-600
+Cafe Coffee Day,No,No,3.6,28,900,Cafes,600-1000
+My Tea House,Yes,No,3.6,62,600,Cafes,300-600
+Hide Out Cafe,No,No,3.7,31,300,Cafes,<300
+CAFE NOVA,No,No,3.2,11,600,Cafes,300-600
+Coffee Tindi,Yes,No,3.8,75,200,Cafes,<300
+Sea Green Cafe,No,No,3.3,4,500,Cafes,300-600
+Cuppa,No,No,3.3,23,550,Cafes,300-600
+Srinathji's Cafe,No,No,3.8,148,550,Cafes,300-600
+Redberrys,Yes,No,4.0,219,600,Cafes,300-600
+Foodiction,Yes,No,2.8,506,500,other,300-600
+Sweet Truth,Yes,No,3.9,35,500,Dining,300-600
+Ovenstory Pizza,Yes,No,3.9,172,750,Dining,600-1000
+Faasos,Yes,No,4.2,415,500,other,300-600
+Behrouz Biryani,Yes,No,3.9,230,650,Dining,600-1000
+Fast And Fresh,Yes,No,2.8,91,400,Dining,300-600
+Szechuan Dragon,Yes,No,4.2,1647,600,Dining,300-600
+Empire Restaurant,Yes,No,4.4,4884,750,other,600-1000
+Maruthi Davangere Benne Dosa,Yes,No,4.0,17,150,Dining,<300
+Chaatimes,Yes,No,3.8,133,200,Dining,<300
+Havyaka Mess,No,No,3.9,28,300,Dining,<300
+McDonald's,Yes,No,3.9,286,500,Dining,300-600
+Domino's Pizza,Yes,No,3.9,540,800,Dining,600-1000
+Onesta,Yes,Yes,4.6,2556,600,other,300-600
+Hotboxit,No,No,3.8,36,400,Dining,300-600
+Kitchen Garden,Yes,No,3.6,244,300,Dining,<300
+Recipe,Yes,No,4.0,804,450,Dining,300-600
+Beijing Bites,Yes,No,3.7,679,850,Dining,600-1000
+Tasty Bytes,Yes,No,3.1,245,300,Dining,<300
+Petoo,No,No,3.7,21,450,Dining,300-600
+Shree Cool Point,Yes,No,4.1,28,150,Dining,<300
+Corner House Ice Cream,No,No,4.3,345,400,Dining,300-600
+Biryanis And More,Yes,No,4.0,618,750,Dining,600-1000
+Roving Feast,No,No,4.0,1047,450,Dining,300-600
+FreshMenu,Yes,No,3.9,627,450,Dining,300-600
+Banashankari Donne Biriyani,Yes,No,3.8,104,300,Dining,<300
+Wamama,Yes,Yes,4.2,354,800,other,600-1000
+Five Star Chicken,No,No,3.6,55,200,Dining,<300
+XO Belgian Waffle,Yes,No,3.7,17,400,Dining,300-600
+Peppy Peppers,No,No,4.2,244,800,other,600-1000
+Goa 0 Km,Yes,Yes,3.6,163,800,Dining,600-1000
+Chinese Kitchen,Yes,No,3.8,58,150,Dining,<300
+Jeet Restaurant,No,Yes,4.0,808,850,Dining,600-1000
+Cake of the Day,No,No,3.7,78,150,Dining,<300
+Kabab Magic,Yes,No,4.1,1720,400,Dining,300-600
+Namma Brahmin's Idli,Yes,No,3.6,34,100,Dining,<300
+Gustoes Beer House,No,No,4.1,868,700,Dining,600-1000
+Sugar Rush,No,No,3.8,39,300,Dining,<300
+Burger King,Yes,No,3.2,71,600,Dining,300-600
+The Good Bowl,Yes,No,3.6,6,500,Dining,300-600
+The Biryani Cafe,No,No,4.1,520,300,Dining,<300
+Spicy Tandoor,No,No,4.1,0,150,Dining,<300
+LSD Cafe,No,No,2.9,84,700,other,600-1000
+Rolls On Wheels,No,No,3.6,299,300,Dining,<300
+Om Sri Vinayaka Chats,No,No,3.6,0,500,Dining,300-600
+Sri Guru Kottureshwara Davangere Benne Dosa,Yes,No,4.1,558,150,Dining,<300
+Devanna Dum Biriyani Centre,Yes,No,3.6,28,300,Dining,<300
+Kolbeh,No,No,3.7,22,500,Dining,300-600
+Upahar Sagar,No,No,3.8,39,350,Dining,300-600
+Kadalu Sea Food Restaurant,Yes,No,3.8,153,500,Dining,300-600
+Frozen Bottle,Yes,No,4.2,146,400,Dining,300-600
+Parimala Sweets,No,No,3.5,14,200,Dining,<300
+Vaishali Deluxe,No,No,3.8,42,700,Dining,600-1000
+Chill Out,No,No,3.8,0,100,Dining,<300
+The Big O Bakes,No,No,4.0,66,300,Dining,<300
+Meghana Foods,Yes,No,4.4,4401,600,Dining,300-600
+Krishna Sagar,No,No,3.5,31,200,Dining,<300
+Dessert Rose,No,No,3.5,7,500,Dining,300-600
+Chickpet Donne Biryani House,No,No,3.7,21,250,Dining,<300
+Me And My Cake,No,No,3.7,0,500,Dining,300-600
+Sunsadm,No,No,3.7,0,400,Dining,300-600
+Annapooraneshwari Mess,No,No,3.7,0,200,Dining,<300
+Thanco's Natural Ice Creams,No,No,3.2,9,300,Dining,<300
+Nandhini Deluxe,No,No,2.6,283,600,Dining,300-600
+Vi Ra's Bar and Restaurant,No,No,3.3,62,800,Dining,600-1000
+Kaggis,No,No,3.8,64,250,Dining,<300
+Ayda Persian Kitchen,No,No,3.7,39,950,Dining,600-1000
+Chatar Patar,No,No,3.7,65,300,Dining,<300
+Polar Bear,Yes,No,3.8,71,400,Dining,300-600
+Kidambi's Kitchen,No,No,3.5,52,300,Dining,<300
+Mane Thindi,No,No,3.7,130,200,Dining,<300
+Kotian Karavali Restaurant,No,No,3.5,10,300,Dining,<300
+Floured-Baked With Love,No,No,3.8,45,400,Dining,300-600
+CAFE NOVA,No,No,3.2,11,600,Dining,300-600
+Cakes & Slices,No,No,3.5,13,300,Dining,<300
+Spice 9,No,No,3.4,8,300,Dining,<300
+Coffee Shopee,No,No,3.4,0,250,Dining,<300
+Naveen Kabab & Biriyani Mane,No,No,3.2,9,300,Dining,<300
+Katriguppe Donne Biryani,No,No,3.2,4,300,Dining,<300
+Hari Super Sandwich,No,No,3.2,0,200,Dining,<300
+Atithi Point Ande Ka Funda,No,No,3.1,29,150,Dining,<300
+Just Bake,No,No,3.4,8,400,Dining,300-600
+Dharwad Line Bazaar Mishra Pedha,No,No,3.4,0,150,Dining,<300
+Cake Bite,No,No,3.4,0,300,Dining,<300
+Aarush's Food Plaza,No,No,3.4,0,200,Dining,<300
+Wood Stove,No,No,3.4,0,150,Dining,<300
+Kulfi & More,No,No,3.4,0,150,Dining,<300
+Kannadigas Karavali,No,No,3.4,0,250,Dining,<300
+K27 - The Pub,No,No,3.1,30,900,Dining,600-1000
+Bengaluru Coffee House,Yes,No,4.1,201,300,Dining,<300
+New Mangalore Lunch Home,No,No,3.3,7,200,Dining,<300
+Coffee Bytes,No,No,3.1,6,100,Dining,<300
+Parjanya Chat Zone,No,No,3.3,17,200,Dining,<300
+Kwality Wall's Swirl's Happiness Station,No,No,2.9,25,200,Dining,<300
+Soms Kitchen & Bakes,No,No,2.9,0,400,Dining,300-600
+Banashankari Nati Style,No,No,2.9,0,350,Dining,300-600
+Ruchi Maayaka,No,No,3.3,8,100,Dining,<300
+Mohitesh Hut Roll,No,No,3.3,0,150,Dining,<300
+Sri Basaveshwar Jolada Rotti Oota,No,No,3.4,0,150,Dining,<300
+Roll Magic Fast Food,No,No,3.4,0,200,Dining,<300
+Foodlieious Multi Cuisine,No,No,3.4,0,100,Dining,<300
+Thanishka Nati And Karavali Style,No,No,3.1,0,400,Dining,300-600
+Swathi Cool Point,No,No,4.1,0,200,Dining,<300
+Kaumudis Juoice,No,No,3.3,0,150,Dining,<300
+Amma - Manae,No,No,3.1,0,400,Dining,300-600
+Sri Sai Tiffannies,No,No,3.3,0,150,Dining,<300
+Hotel Andhra Speices,No,No,2.9,0,250,Dining,<300
+Sri Murari Family Restaurant,No,No,2.9,0,250,Dining,<300
+Aramane Donne Biriyani,No,No,2.9,0,150,Dining,<300
+Darkolates,No,No,3.3,0,200,Dining,<300
+Swaada Healthy Kitchen,No,No,3.3,0,350,Dining,300-600
+Gawdaru Mane Beriyani,No,No,3.3,0,300,Dining,<300
+Melting Melodies,No,No,3.3,0,100,Dining,<300
+New Indraprasta,No,No,3.3,0,150,Dining,<300
+Anna Kuteera,Yes,No,4.0,771,450,Dining,300-600
+Darbar,No,No,3.0,98,800,Dining,600-1000
+Vijayalakshmi,Yes,No,3.9,47,200,Dining,<300
